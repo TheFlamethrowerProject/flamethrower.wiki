@@ -34,3 +34,5 @@ Note the orientation of the following parts. You may print multiple parts t once
 ![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/horn.png)
 
 ![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/top.png)
+
+## Assembly
