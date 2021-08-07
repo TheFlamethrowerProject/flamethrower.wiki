@@ -17,4 +17,20 @@ All of the parts can be [rinted without supports in PLA at 0.2mm resolution. You
 
 Note the orientation of the following parts. You may print multiple parts t once depending on your printer's volume. Mind your retraction settings and beware of stringing if you choose to do so.
 
-[[blob/master/Media/PrintOrientation/box.png]]
+![](https://raw.githubusercontent.com/SamsonTaxon/flamethrower/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/Chassis_S1.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/Chassis_S2.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/Nozzle.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/bottom.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/box.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/cage.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/disc.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/horn.png)
+
+![](https://github.com/SamsonTaxon/flamethrower/raw/884128e301425c9eb6eb6525920e90de5d9a6582/Media/PrintOrientation/top.png)
