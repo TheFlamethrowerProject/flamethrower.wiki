@@ -17,4 +17,4 @@ All of the parts can be [rinted without supports in PLA at 0.2mm resolution. You
 
 Note the orientation of the following parts. You may print multiple parts t once depending on your printer's volume. Mind your retraction settings and beware of stringing if you choose to do so.
 
-![](Media/PrintOrientation/box.png)
+[[blob/master/Media/PrintOrientation/box.png]]
