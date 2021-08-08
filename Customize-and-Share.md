@@ -1,0 +1,1 @@
+CAD files coming soon. If you modify or improve the design please share your changes with the community! The Samson Taxon Flamethrower is licensed under the GPL. Link to the original project when publishing any modifications.
